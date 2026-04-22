@@ -1,0 +1,84 @@
+{
+  "devices": [
+    {
+      "brand": "SAMSUNG",
+      "models": ["A系列", "S系列", "Note系列", "M系列", "F系列", "Z系列"],
+      "android_versions": ["9", "10", "11", "12", "13", "14", "15", "16"],
+      "chipsets": ["Exynos", "Snapdragon", "Mediatek"],
+      "unlock_methods": ["bootloader", "frp", "network", "bypass"]
+    },
+    {
+      "brand": "XIAOMI",
+      "models": ["Mi Series", "Redmi Series", "Poco Series", "Black Shark"],
+      "android_versions": ["9", "10", "11", "12", "13", "14", "15", "16"],
+      "chipsets": ["Snapdragon", "Mediatek", "Dimensity"],
+      "unlock_methods": ["bootloader", "frp", "mi_account", "bypass"]
+    },
+    {
+      "brand": "HUAWEI",
+      "models": ["P Series", "Mate Series", "Nova Series", "Y Series"],
+      "android_versions": ["9", "10", "11", "12"],
+      "chipsets": ["Kirin", "Snapdragon"],
+      "unlock_methods": ["frp", "huawei_id", "bypass"]
+    },
+    {
+      "brand": "OPPO",
+      "models": ["Find Series", "Reno Series", "A Series", "F Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14"],
+      "chipsets": ["Snapdragon", "Mediatek", "Dimensity"],
+      "unlock_methods": ["frp", "bootloader", "bypass"]
+    },
+    {
+      "brand": "VIVO",
+      "models": ["X Series", "V Series", "Y Series", "T Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14"],
+      "chipsets": ["Snapdragon", "Mediatek", "Exynos"],
+      "unlock_methods": ["frp", "bootloader", "bypass"]
+    },
+    {
+      "brand": "REALME",
+      "models": ["GT Series", "Number Series", "C Series", "Narzo Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14", "15"],
+      "chipsets": ["Snapdragon", "Dimensity", "Mediatek"],
+      "unlock_methods": ["frp", "bootloader", "bypass"]
+    },
+    {
+      "brand": "TECNO",
+      "models": ["Camon Series", "Spark Series", "Pova Series", "Phantom Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14"],
+      "chipsets": ["Mediatek", "Helio"],
+      "unlock_methods": ["frp", "bypass"]
+    },
+    {
+      "brand": "INFINIX",
+      "models": ["Zero Series", "Note Series", "Hot Series", "Smart Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14"],
+      "chipsets": ["Mediatek", "Helio", "Dimensity"],
+      "unlock_methods": ["frp", "bypass"]
+    },
+    {
+      "brand": "NOKIA",
+      "models": ["G Series", "X Series", "C Series", "Classic Series"],
+      "android_versions": ["9", "10", "11", "12", "13"],
+      "chipsets": ["Snapdragon", "Unisoc"],
+      "unlock_methods": ["bootloader", "frp"]
+    },
+    {
+      "brand": "APPLE",
+      "models": ["iPhone 11", "iPhone 12", "iPhone 13", "iPhone 14", "iPhone 15"],
+      "ios_versions": ["15", "16", "17", "18"],
+      "chipsets": ["A13", "A14", "A15", "A16", "A17"],
+      "unlock_methods": ["icloud_bypass", "network"]
+    },
+    {
+      "brand": "MEDIATEK",
+      "models": ["MT6739", "MT6765", "MT6785", "MT6833", "MT6893", "Dimensity Series"],
+      "android_versions": ["9", "10", "11", "12", "13", "14", "15", "16"],
+      "chipsets": ["Helio A", "Helio P", "Helio G", "Dimensity"],
+      "unlock_methods": ["bootloader", "frp", "meta_mode"]
+    }
+  ],
+  "compatible_android": [9, 10, 11, 12, 13, 14, 15, 16],
+  "total_supported_devices": 1250,
+  "last_update": "2026-04-22"
+}
